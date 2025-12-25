@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{54474B45-5A14-4B84-BB1C-1AD54C7A1FCC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{95A8E230-81E0-46E2-B518-95C42403EAD5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{35A73DA9-4981-460B-BBEF-CC8C3A289DF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionPronia.Domain", "src\Core\OnionPronia.Domain\OnionPronia.Domain.csproj", "{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionPronia.Application", "src\Core\OnionPronia.Application\OnionPronia.Application.csproj", "{E6B14BE0-4254-43AA-A3B1-2B3A735F315E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionPronia.Persistence", "src\Infrastructure\OnionPronia.Persistence\OnionPronia.Persistence.csproj", "{DEA492AF-16D9-40DC-86DD-287F5C6B5A14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionPronia.Infrastructure", "src\Infrastructure\OnionPronia.Infrastructure\OnionPronia.Infrastructure.csproj", "{E965B7C7-1959-446E-8913-8B3F55238D0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionPronia.API", "Presentation\OnionPronia.API\OnionPronia.API.csproj", "{3E473504-F740-4176-BDC3-72A3523517AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6B14BE0-4254-43AA-A3B1-2B3A735F315E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6B14BE0-4254-43AA-A3B1-2B3A735F315E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6B14BE0-4254-43AA-A3B1-2B3A735F315E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6B14BE0-4254-43AA-A3B1-2B3A735F315E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEA492AF-16D9-40DC-86DD-287F5C6B5A14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEA492AF-16D9-40DC-86DD-287F5C6B5A14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEA492AF-16D9-40DC-86DD-287F5C6B5A14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEA492AF-16D9-40DC-86DD-287F5C6B5A14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E965B7C7-1959-446E-8913-8B3F55238D0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E965B7C7-1959-446E-8913-8B3F55238D0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E965B7C7-1959-446E-8913-8B3F55238D0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E965B7C7-1959-446E-8913-8B3F55238D0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E473504-F740-4176-BDC3-72A3523517AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E473504-F740-4176-BDC3-72A3523517AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E473504-F740-4176-BDC3-72A3523517AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E473504-F740-4176-BDC3-72A3523517AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{54474B45-5A14-4B84-BB1C-1AD54C7A1FCC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{95A8E230-81E0-46E2-B518-95C42403EAD5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9D72DE56-A8A8-485E-AA25-1ECE1FE11E01} = {54474B45-5A14-4B84-BB1C-1AD54C7A1FCC}
+		{E6B14BE0-4254-43AA-A3B1-2B3A735F315E} = {54474B45-5A14-4B84-BB1C-1AD54C7A1FCC}
+		{DEA492AF-16D9-40DC-86DD-287F5C6B5A14} = {95A8E230-81E0-46E2-B518-95C42403EAD5}
+		{E965B7C7-1959-446E-8913-8B3F55238D0E} = {95A8E230-81E0-46E2-B518-95C42403EAD5}
+		{3E473504-F740-4176-BDC3-72A3523517AE} = {35A73DA9-4981-460B-BBEF-CC8C3A289DF8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {231AAD89-11DD-46BD-8310-D51948148CB6}
+	EndGlobalSection
+EndGlobal
